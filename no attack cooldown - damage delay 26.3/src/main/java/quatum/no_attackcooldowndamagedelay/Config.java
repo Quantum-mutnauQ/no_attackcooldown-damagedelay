@@ -103,6 +103,7 @@ public class Config
                 try (Writer writer = Files.newBufferedWriter(CUSTOM_DAMAGE_FILE)) {
                     GSON.toJson(CustomDamageValuesValue, writer);
                 }
+                CustomDamageValuesValue = new HashMap<>();
                 return;
             }
 
