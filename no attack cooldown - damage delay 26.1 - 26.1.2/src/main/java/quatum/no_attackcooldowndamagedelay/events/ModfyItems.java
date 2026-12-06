@@ -26,7 +26,7 @@ public class ModfyItems {
             Item item = BuiltInRegistries.ITEM.getValue(Identifier.parse(idString));
             if (item == Items.AIR) return;
 
-            event.modify(item, (builder, context, i) -> builder.set(
+            event.modify(item, (builder) -> builder.set(
                     DataComponents.ATTRIBUTE_MODIFIERS, ItemAttributeModifiers.builder()
                             .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(Item.BASE_ATTACK_DAMAGE_ID, damage, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND).build()));
         });
